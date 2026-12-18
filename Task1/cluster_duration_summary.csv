@@ -1,0 +1,5 @@
+state,state_name,occurrences,mean_duration_minutes,median_duration_minutes,p95_duration_minutes
+0,Lower-load active,159,5.220125786163522,5.0,5.0
+1,Normal active,3021,5.004965243296922,5.0,5.0
+2,Elevated-load active,3157,5.001583782071587,5.0,5.0
+3,High-temperature active,518,5.0,5.0,5.0

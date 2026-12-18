@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What performance indicators should be monitored for cyclones?",
+    "retrieved_chunks": 4,
+    "citation_count": 4,
+    "keyword_hits": 2,
+    "keyword_recall": 0.667,
+    "has_citation": true
+  },
+  {
+    "question": "What factors affect cyclone pressure drop?",
+    "retrieved_chunks": 4,
+    "citation_count": 4,
+    "keyword_hits": 3,
+    "keyword_recall": 1.0,
+    "has_citation": true
+  },
+  {
+    "question": "What is the relationship between inlet velocity and cyclone efficiency?",
+    "retrieved_chunks": 4,
+    "citation_count": 4,
+    "keyword_hits": 3,
+    "keyword_recall": 1.0,
+    "has_citation": true
+  }
+]

@@ -1,0 +1,7 @@
+metric,value
+source_rows,377719
+strict_index_rows,378580
+missing_timestamp_rows,861
+duplicate_timestamps,0
+rows_with_any_missing_sensor,2456
+rows_with_all_sensors_missing,2181
